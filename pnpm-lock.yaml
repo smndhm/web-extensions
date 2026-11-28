@@ -192,8 +192,8 @@ importers:
         specifier: 1.5.0
         version: 1.5.0(oxlint@1.95.0)(playwright@1.65.1)(postcss@8.5.33)(prettier@3.10.1)(stylelint@16.26.1(supports-color@7.2.0)(typescript@7.0.2))(supports-color@7.2.0)
       '@scaleway/changesets-renovate':
-        specifier: 4.0.6
-        version: 4.0.6(@changesets/cli@3.0.3)(supports-color@7.2.0)
+        specifier: 4.0.7
+        version: 4.0.7(@changesets/cli@3.0.3)(supports-color@7.2.0)
       oxlint:
         specifier: 1.95.0
         version: 1.95.0
@@ -987,8 +987,8 @@ packages:
   '@rolldown/pluginutils@1.1.1':
     resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
 
-  '@scaleway/changesets-renovate@4.0.6':
-    resolution: {integrity: sha512-svUaM/xLN12Y03mK/PVfWmCUED8MNc+1FhsVYFoTQSVZ5/NravYzGdqLv4MuHGvD3FX8LVkU+VCoC3DHrNsKiA==}
+  '@scaleway/changesets-renovate@4.0.7':
+    resolution: {integrity: sha512-Kqx3hn39xq+ouSQOD71+f7kSuoIj1iovqY4mruguSWpj7Hh8XwnYxBZSfP90tD97a6dXl0qtuDY7A4TVfxbDLA==}
     engines: {node: 24.x || 25.x || 26.x}
     hasBin: true
     peerDependencies:
@@ -997,8 +997,8 @@ packages:
   '@simple-git/args-pathspec@1.0.4':
     resolution: {integrity: sha512-EtMX6XjRWSastG2SdkmSQByPtJ9dx/NIjnHbpQPCYt62j4RmSx5rgLTGpw0YCjF5h191gZOmBfheOT23cRSFdw==}
 
-  '@simple-git/argv-parser@2.0.1':
-    resolution: {integrity: sha512-M++IaVWrN+vYalilOHfwvT2IL3wYZtVEBQpmX6DLSOJLtxbZ+SUeIDE3IiPogzhPACLajwtxfa5rp+ZX1FczzQ==}
+  '@simple-git/argv-parser@3.0.0':
+    resolution: {integrity: sha512-MhLm6/9J7PiVZghJnaJG4tOc+rTotsSINJkjbUqZA7lYmYklOXdk+d0UZ8Pm8WFcMuxafx3oSUIYYYnPY92GTQ==}
 
   '@tokenizer/token@0.3.0':
     resolution: {integrity: sha512-OvjF+z51L3ov0OyAU0duzsYuvO01PH7x4t6DJx+guahgTnBHkhJdG7soQeTSFLWN3efnHyibZ4Z8l2EuWwJN3A==}
@@ -3354,8 +3354,8 @@ packages:
     resolution: {integrity: sha512-bzyZ1e88w9O1iNJbKnOlvYTrWPDl46O1bG0D3XInv+9tkPrxrN8jUUTiFlDkkmKWgn1M6CfIA13SuGqOa9Korw==}
     engines: {node: '>=14'}
 
-  simple-git@4.0.2:
-    resolution: {integrity: sha512-l0sIsv9VrPwovKELFDBOj/lhmIcbMvxBk2B+hRhsMM4/VL3gKtuZvYnBNixVo+N/0HnqQx2cBdLvxnAbygHpqA==}
+  simple-git@4.1.0:
+    resolution: {integrity: sha512-FZJESy4Vxahk4eOadmRsWF5TjhCrfpDP563j8jAMbMEi/phIHPDgzN/tDkRIZ2GyQdLKEeXMPXqA8hhWjAdQZA==}
 
   sisteransi@2.0.0:
     resolution: {integrity: sha512-2WCqLdt12eN6ehLI50S2/ZxoowXU3DD1KVPRyVP0WEsFahrGZZmCdq1K59qjJljMRIDTwx1D9YaRK+hDneBUMg==}
@@ -4712,18 +4712,18 @@ snapshots:
 
   '@rolldown/pluginutils@1.1.1': {}
 
-  '@scaleway/changesets-renovate@4.0.6(@changesets/cli@3.0.3)(supports-color@7.2.0)':
+  '@scaleway/changesets-renovate@4.0.7(@changesets/cli@3.0.3)(supports-color@7.2.0)':
     dependencies:
       '@changesets/cli': 3.0.3
       '@changesets/config': 4.0.1
-      simple-git: 4.0.2(supports-color@7.2.0)
+      simple-git: 4.1.0(supports-color@7.2.0)
       yaml: 2.9.1
     transitivePeerDependencies:
       - supports-color
 
   '@simple-git/args-pathspec@1.0.4': {}
 
-  '@simple-git/argv-parser@2.0.1':
+  '@simple-git/argv-parser@3.0.0':
     dependencies:
       '@simple-git/args-pathspec': 1.0.4
 
@@ -7346,12 +7346,12 @@ snapshots:
 
   signal-exit@4.1.0: {}
 
-  simple-git@4.0.2(supports-color@7.2.0):
+  simple-git@4.1.0(supports-color@7.2.0):
     dependencies:
       '@kwsites/file-exists': 1.1.1(supports-color@7.2.0)
       '@kwsites/promise-deferred': 1.1.1
       '@simple-git/args-pathspec': 1.0.4
-      '@simple-git/argv-parser': 2.0.1
+      '@simple-git/argv-parser': 3.0.0
       debug: 4.4.3(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
