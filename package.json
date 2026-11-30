@@ -27,7 +27,7 @@
     "prepare": "dev-config hooks"
   },
   "devDependencies": {
-    "@changesets/cli": "3.0.3",
+    "@changesets/cli": "3.1.0",
     "@dume/dev-config": "1.5.0",
     "@scaleway/changesets-renovate": "4.0.7",
     "oxlint": "1.95.0",
