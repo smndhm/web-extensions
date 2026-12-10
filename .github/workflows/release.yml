@@ -27,7 +27,7 @@ jobs:
         with:
           fetch-depth: 0 # changeset publish compares against the existing tags
 
-      - uses: smndhm/dev-config/ci/setup@4fe32e828b08833019e777a23503784d669b70bc # main
+      - uses: smndhm/dev-config/ci/setup@4fa2258b85bcb6de493ec1b493e77f7f204e1d61 # main
 
       # The version script draws Music Bridge's logo colors and renders its images when its version changes
       - name: Pending changesets
