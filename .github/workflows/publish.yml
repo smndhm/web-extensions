@@ -72,7 +72,7 @@ jobs:
           # The tags of the previous releases, to tell whether the listing texts changed
           fetch-depth: 0
 
-      - uses: smndhm/dev-config/ci/setup@acb1f387753f430e9f8391ad6afb02593c707caa # main
+      - uses: smndhm/dev-config/ci/setup@46419a4eef177d57de3585c7af38d13be3d74355 # main
 
       - name: Type check
         run: pnpm compile
