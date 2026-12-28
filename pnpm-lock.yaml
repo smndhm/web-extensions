@@ -219,8 +219,8 @@ importers:
         specifier: 1.5.0
         version: 1.5.0(oxlint@1.99.0)(playwright@1.66.1)(postcss@8.5.35)(prettier@3.10.3)(stylelint@16.26.1(supports-color@7.2.0)(typescript@7.1.2))(supports-color@7.2.0)
       '@dume/ds':
-        specifier: 0.10.0
-        version: 0.10.0
+        specifier: 0.11.0
+        version: 0.11.0
       playwright:
         specifier: 1.66.1
         version: 1.66.1
@@ -265,8 +265,8 @@ importers:
         specifier: 1.5.0
         version: 1.5.0(oxlint@1.99.0)(playwright@1.66.1)(postcss@8.5.35)(prettier@3.10.3)(stylelint@16.26.1(supports-color@7.2.0)(typescript@7.1.2))(supports-color@7.2.0)
       '@dume/ds':
-        specifier: 0.10.0
-        version: 0.10.0
+        specifier: 0.11.0
+        version: 0.11.0
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
@@ -517,8 +517,8 @@ packages:
       stylelint:
         optional: true
 
-  '@dume/ds@0.10.0':
-    resolution: {integrity: sha512-WbwxWYYyCvF/ZJFz7CKqiZ3MFDfGWCsxoaiD0LuLiIUNZN4Epf/DLXS2VOKHDZFCfqJUPqQSYPS2w48BIL8sbg==}
+  '@dume/ds@0.11.0':
+    resolution: {integrity: sha512-lS4nKMe184XefSP5upAJ/yQIVtrG35cwrMNgzDYEut1NC01dIUnTEJIJDy5rxtW9Iv1gj2A8YG8YAhRDRtZyQg==}
 
   '@eslint-community/eslint-utils@4.10.1':
     resolution: {integrity: sha512-cuadcxVFE8sDK6iWJbs8Sn0av2Nrh2QSGQhVlBW9AaAHqHwjWsZHT8LJ4hFGPh7ASBV2deFdM7H/DPjulmh8rg==}
@@ -587,11 +587,11 @@ packages:
     resolution: {integrity: sha512-5D2qVpZrgpjtqU4eNOcWGp1gnUCgjfM+vKGE2y03kKN6z5EBhtx0qdRFbg8QuNNj8wXNoX93KJoYb+NqoxswmQ==}
     engines: {node: '>=14.0.0', npm: '>=7.0.0'}
 
-  '@fontsource-variable/bricolage-grotesque@5.3.0':
-    resolution: {integrity: sha512-TLi9Q4hJjS2UvoTMRSS2nHu6c4R56lAw60NR9QYtVRCHn0XtsFpiEhNffZ8Glsoxu6wEEwLKBP8lb94J52PNBA==}
+  '@fontsource-variable/bricolage-grotesque@5.3.2':
+    resolution: {integrity: sha512-Q4zdPkiFwxUc4xSvYU5fUrmBErcyiB/Il1ovE91Esz5GG/IzVHRK5GJsYmc/TINqlWnoM8UVqJkpjP7x2awYIQ==}
 
-  '@fontsource-variable/instrument-sans@5.3.0':
-    resolution: {integrity: sha512-u4gKbDBTNFGkg997tfQn3eHOhHuquWUFTRT/rwzuKtrxX5P2ekfs2x+LgBPP4P32+cC+vUwF1Cr+IdRoPQbrGw==}
+  '@fontsource-variable/instrument-sans@5.3.1':
+    resolution: {integrity: sha512-wzGCv+XcXpLmEGHols6perKNHgP9yzf4Qvrr2Q7z10wb2SxAHmYJDsVzXSGhBrabKMalfFHBC0zOIL6MiGkK9A==}
 
   '@fregante/relaxed-json@2.0.0':
     resolution: {integrity: sha512-PyUXQWB42s4jBli435TDiYuVsadwRHnMc27YaLouINktvTWsL3FcKrRMGawTayFk46X+n5bE23RjUTWQwrukWw==}
@@ -4311,10 +4311,10 @@ snapshots:
       - postcss
       - supports-color
 
-  '@dume/ds@0.10.0':
+  '@dume/ds@0.11.0':
     dependencies:
-      '@fontsource-variable/bricolage-grotesque': 5.3.0
-      '@fontsource-variable/instrument-sans': 5.3.0
+      '@fontsource-variable/bricolage-grotesque': 5.3.2
+      '@fontsource-variable/instrument-sans': 5.3.1
       modern-normalize: 3.0.1
       prismjs: 1.30.0
 
@@ -4400,9 +4400,9 @@ snapshots:
 
   '@fluent/syntax@0.19.0': {}
 
-  '@fontsource-variable/bricolage-grotesque@5.3.0': {}
+  '@fontsource-variable/bricolage-grotesque@5.3.2': {}
 
-  '@fontsource-variable/instrument-sans@5.3.0': {}
+  '@fontsource-variable/instrument-sans@5.3.1': {}
 
   '@fregante/relaxed-json@2.0.0': {}
 
